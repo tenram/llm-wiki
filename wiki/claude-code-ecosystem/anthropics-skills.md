@@ -64,3 +64,5 @@ Bibek Poudel's summary of the pattern restates the spec in blunter, activation-f
 - [Impeccable](impeccable.md) — design-focused commands and deterministic UI checks for coding agents.
 - [Agentic Awesome Skills](../antigravity-ecosystem/agentic-awesome-skills.md) — cross-tool skill catalogs built on the open format.
 - [Agent Skill Collections](agent-skill-collections.md) — current Cursor and Addy Osmani examples of task-matched collections.
+- [Github Skills](github-skills.md) — professional GitHub repository skills built on the compatible Agent Skills model.
+- [Open-Source Project Init Skill](opensource-project-init.md) — staged open-source repository setup with accessibility constraints.

@@ -1,5 +1,9 @@
 # Wiki Log
 
+## [2026-12-23] ingest | Open-Source Project Init Skill and Github Skills
+- Updated: Anthropic Agent Skills
+- Updated: Agent Skill Collections
+
 ## [2026-11-15] ingest | Harness² and Modern Web Guidance
 - Updated: Harness Design Principles (Harness² cross-reference added)
 - Updated: Agent Skill Collections (Modern Web Guidance cross-reference added)
@@ -293,3 +297,13 @@
 
 ## [2026-11-21] ingest | Cursor pstack skills
 - Updated: Agent Skill Collections (new Cursor pstack source snapshot)
+
+## [2026-12-14] ingest | Wigolo
+- Updated: KnockOutEZ and Wigolo (repository README details and focused article cross-link)
+
+## [2026-12-14] ingest | Antigravity Awesome Skills (ar27111994)
+- Updated: Agentic Awesome Skills (fork snapshot, current catalog count, and installation surface)
+
+## [2026-12-14] ingest | Paper Office, OpenCode + Cloudflare, and GoDaddy gddy Agent Skill
+- Updated: OpenCode + Cloudflare (current documentation snapshot)
+- Updated: GoDaddy gddy Agent Skill (current installation and safety details)

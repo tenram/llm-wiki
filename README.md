@@ -46,9 +46,10 @@ Frameworks and essays on the scaffolding (tools, state control, orchestration) a
 | [Experts](wiki/ai-agent-harnesses/experts.md) | JavaScript assistant/tool runtime with lifecycle hooks, delegation, streaming, and OpenAI Assistants integration | 2026-11-15 |
 | [Omnigent](wiki/ai-agent-harnesses/omnigent.md) | End-to-end agent harness tests for local servers, SDKs, CLIs, terminals, authentication, and MCP bridges | 2026-11-15 |
 | [Ruvnet Agent Ecosystem](wiki/ai-agent-harnesses/ruvnet-agent-ecosystem.md) | Profile-level index of ruflo, RuView, and related agent, orchestration, memory, DevOps, and sensing projects | 2026-11-15 |
-| [KnockOutEZ and Wigolo](wiki/ai-agent-harnesses/knockoutez-profile.md) | Towhid Khan’s developer profile, centered on local-first agent research tooling and related infrastructure projects | 2026-11-21 |
+| [KnockOutEZ and Wigolo](wiki/ai-agent-harnesses/knockoutez-profile.md) | Towhid Khan’s developer profile, centered on local-first agent research tooling and related infrastructure projects | 2026-12-14 |
+| [Wigolo](wiki/ai-agent-harnesses/wigolo.md) | Local-first web intelligence for AI agents through MCP, REST, SDKs, and framework integrations, with keyless retrieval and evidence-aware results | 2026-12-14 |
 | [Agent Infrastructure as the Product Layer](wiki/ai-agent-harnesses/agent-infrastructure-briefing.md) | Dated briefing on memory, orchestration, management, observability, and accountability as the agent product layer | 2026-11-21 |
-| [OpenCode + Cloudflare](wiki/ai-agent-harnesses/cloudflare-opencode.md) | Layered OpenCode integration using Cloudflare Skills, MCP, Wrangler, CLI, and agent-friendly documentation | 2026-11-21 |
+| [OpenCode + Cloudflare](wiki/ai-agent-harnesses/cloudflare-opencode.md) | Layered OpenCode integration using Cloudflare Skills, MCP, Wrangler, CLI, and agent-friendly documentation | 2026-12-14 |
 
 ## claude-code-ecosystem
 
@@ -56,7 +57,7 @@ Skills, plugins, and workflow integrations built on or around Claude Code.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
-| [Anthropic Agent Skills](wiki/claude-code-ecosystem/anthropics-skills.md) | Anthropic's reference spec and examples for dynamically-loaded Claude skills, plus the formal open agentskills.io format specification | 2026-11-15 |
+| [Anthropic Agent Skills](wiki/claude-code-ecosystem/anthropics-skills.md) | Anthropic's reference spec and examples for dynamically-loaded Claude skills, plus the formal open agentskills.io format specification | 2026-12-23 |
 | [Academic Research Skills](wiki/claude-code-ecosystem/academic-research-skills.md) | Multi-agent research-to-publication pipeline with non-bypassable human oversight gates | 2026-07-11 |
 | [UI UX Pro Max Skill](wiki/claude-code-ecosystem/ui-ux-pro-max-skill.md) | BM25-ranked design intelligence skill covering styles, palettes, typography, and full design-system generation | 2026-07-11 |
 | [article-writing-skills](wiki/claude-code-ecosystem/article-writing-skills.md) | System prompts emulating engineers' explanatory thinking patterns, not their prose style | 2026-07-11 |
@@ -71,7 +72,9 @@ Skills, plugins, and workflow integrations built on or around Claude Code.
 | [i-have-adhd](wiki/claude-code-ecosystem/i-have-adhd.md) | Cross-agent output style skill that leads with actions, suppresses tangents, caps lists, and ends with one next step | 2026-09-30 |
 | [ASD-STE100 Skill](wiki/claude-code-ecosystem/asd-ste100-skill.md) | Aerospace controlled-language rules repurposed for unambiguous agent-facing text | 2026-10-05 |
 | [Impeccable](wiki/claude-code-ecosystem/impeccable.md) | Design vocabulary, UI review commands, live iteration, and deterministic checks for coding agents | 2026-11-21 |
-| [Agent Skill Collections](wiki/claude-code-ecosystem/agent-skill-collections.md) | Cursor, Addy Osmani, and Google Chrome collections showing task-matched SKILL.md workflows and activation metadata | 2026-11-21 |
+| [Agent Skill Collections](wiki/claude-code-ecosystem/agent-skill-collections.md) | Cursor, Addy Osmani, Google Chrome, and Paldom collections showing task-matched SKILL.md workflows and activation metadata | 2026-12-23 |
+| [Github Skills](wiki/claude-code-ecosystem/github-skills.md) | Paldom's eight-skill collection for README, documentation, community health, issue intake, repository protections, discoverability, and OSS audits | 2026-12-23 |
+| [Open-Source Project Init Skill](wiki/claude-code-ecosystem/opensource-project-init.md) | Taylor Arndt's staged, accessibility-first checklist for turning a working folder into a safely published GitHub open-source repository | 2026-12-23 |
 | [GPT Image 2 Skill](wiki/claude-code-ecosystem/gpt-image2-skill.md) | Gallery-first, CLI-first image generation and editing skill with attribution, installation, and animation safeguards | 2026-11-15 |
 | [Rodin Socratic Dialogue Skill](wiki/claude-code-ecosystem/rodin-socratic-dialogue.md) | French-language prompt for evidence-aware Socratic discussion and anti-echo-chamber questioning | 2026-11-15 |
 | [Anti-AI Slop Writing Guidance](wiki/claude-code-ecosystem/anti-ai-slop-writing-guidance.md) | Replacement-table editing aid for reducing generic, inflated, and unsupported AI phrasing | 2026-11-15 |
@@ -92,7 +95,7 @@ Agent-first skill catalogs and Antigravity-compatible installation surfaces.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
-| [Agentic Awesome Skills](wiki/antigravity-ecosystem/agentic-awesome-skills.md) | Cross-tool agent skill catalogs with exact-stack validation, immutable plan preview, bundles, workflows, and Antigravity support | 2026-11-10 |
+| [Agentic Awesome Skills](wiki/antigravity-ecosystem/agentic-awesome-skills.md) | Cross-tool agent skill catalogs with installable 1,344+ skill snapshots, bundles, workflows, generated catalogs, and host-specific installation paths | 2026-12-14 |
 | [Aura Skills](wiki/antigravity-ecosystem/aura-skills.md) | Client-rendered Aura AI website-builder skills page; raw capture exposes marketing metadata but not the catalog | 2026-11-15 |
 
 ## agent-memory-systems
@@ -200,6 +203,7 @@ Tools for converting documents into structured, LLM-usable formats.
 | [LlamaIndex (run-llama)](wiki/document-processing/llamaindex.md) | Document processing platform for AI: cloud LlamaParse OCR/extract plus open-source LiteParse (Rust), LlamaAgents, and SDKs | 2026-09-17 |
 | [Gotenberg](wiki/document-processing/gotenberg.md) | Docker-based HTTP API converting HTML/URL/Markdown/Office documents to PDF via Chromium and LibreOffice, plus PDF merge/split/watermark/encrypt and PDF/A, PDF/UA | 2026-10-13 |
 | [Typst](wiki/document-processing/typst.md) | Open-source typesetting project whose contribution guide stresses small, discussed, human-authored changes | 2026-11-15 |
+| [Paper Office](wiki/document-processing/paper-office.md) | Agent-oriented DOCX, PPTX, and XLSX packages that preserve Office package structure, guard edits, and verify brownfield document changes | 2026-12-14 |
 
 ## research-and-training
 
@@ -266,7 +270,7 @@ General-purpose developer utilities and browser-based tools.
 | [Modern Web Guidance](wiki/dev-tools/modern-web-guidance.md) | Browser-platform skill collection with compatibility guidance, legacy-pattern scans, and token-efficient retrieval for coding agents | 2026-11-15 |
 | [tmux for Local Development](wiki/dev-tools/tmux-for-local-development.md) | Sessions, windows, panes, restoration, and keyboard-first terminal workspaces for local development | 2026-11-21 |
 | [Astro Getting Started](wiki/dev-tools/astro-getting-started.md) | Official Astro documentation map covering project setup, components, islands, content, routing, integrations, and deployment | 2026-11-21 |
-| [GoDaddy gddy Agent Skill](wiki/dev-tools/godaddy-gddy-agent-skill.md) | Agent-operated domain and DNS CLI workflow with dry runs, account checks, and purchase confirmation | 2026-11-21 |
+| [GoDaddy gddy Agent Skill](wiki/dev-tools/godaddy-gddy-agent-skill.md) | Agent-operated domain and DNS CLI workflow with dry runs, account checks, purchase confirmation, and multi-agent installation | 2026-12-14 |
 
 ## web-standards
 
